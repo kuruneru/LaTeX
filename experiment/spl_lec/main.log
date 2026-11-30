@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.17.0 (TeX Live 2023)  (format=lualatex 2026.5.10)  30 NOV 2026 23:32
+This is LuaHBTeX, Version 1.17.0 (TeX Live 2023)  (format=lualatex 2026.4.8)  1 DEC 2026 00:26
  restricted system commands enabled.
 **main.tex
 (./main.tex
@@ -1109,11 +1109,11 @@ LaTeX Font Info:    Font shape `JY3/mc/m/n' will be
 
 Here is how much of LuaTeX's memory you used:
  19776 strings out of 478285
- 156562,1977958 words of node,token memory allocated
+ 156564,1977958 words of node,token memory allocated
  1111 words of node memory still in use:
    11 hlist, 2 vlist, 6 rule, 2 glue, 4 kern, 2 glyph, 225 attribute, 50 glue_sp
 ec, 32 attribute_list, 2 write, 14 user_defined nodes
-   avail lists: 1:19,2:44071,3:418,4:157,5:171,6:28,7:4230,8:5,9:1983,10:45
+   avail lists: 1:18,2:44067,3:418,4:156,5:171,6:28,7:4228,8:4,9:1983,10:46
  39129 multiletter control sequences out of 65536+600000
  71 fonts using 53517239 bytes
  110i,6n,102p,1729b,305s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1127,7 +1127,7 @@ xmf-dist/fonts/opentype/public/lm/lmsans10-bold.otf></usr/share/texlive/texmf-di
 st/fonts/opentype/public/lm/lmroman12-regular.otf></usr/share/texlive/texmf-dist
 /fonts/opentype/public/haranoaji/HaranoAjiMincho-Regular.otf></usr/share/texlive
 /texmf-dist/fonts/type1/public/lm/lmr10.pfb>
-Output written on main.pdf (2 pages, 94856 bytes).
+Output written on main.pdf (2 pages, 118099 bytes).
 
 PDF statistics: 75 PDF objects out of 1000 (max. 8388607)
  45 compressed objects within 1 object stream
